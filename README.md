@@ -6,7 +6,7 @@ A modern, dark-themed personal portfolio website built with vanilla HTML, CSS, a
 
 ## 🔗 Live Demo
 
-- **Netlify:** [Coming Soon](#)
+- **Netlify:** [(https://sudhanshpersonalportfolio.netlify.app/)](#)
 - **GitHub Pages:** [https://sudhansh81205.github.io/Personal_Portfolio/](https://sudhansh81205.github.io/Personal_Portfolio/)
 
 ## ✨ Features
